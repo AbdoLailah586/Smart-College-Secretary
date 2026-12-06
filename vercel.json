@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/wa/:path*",
+      "destination": "/api/wa?__wa_route=:path*"
+    }
+  ]
+}
